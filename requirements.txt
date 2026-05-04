@@ -1,0 +1,35 @@
+# === LEVEL 0: Fundamentals ===
+# Environment variables
+python-dotenv>=1.0.0
+
+# HTTP client for APIs
+requests>=2.31.0
+
+# === LEVEL 1: LLM ===
+# Ollama Python client
+ollama>=0.1.0
+
+# === LEVEL 2: Speech-to-Text ===
+faster-whisper>=0.10.0
+sounddevice>=0.4.6
+scipy>=1.11.0
+webrtcvad>=2.0.10
+numpy>=1.24.0
+
+# === LEVEL 3: Text-to-Speech ===
+# OpenAI for TTS
+openai>=1.0.0
+
+# === LEVEL 4: Optional Tools ===
+# Groq client - free API alternative
+groq>=0.4.0
+
+# beautifulsoup4
+# duckduckgo-search
+
+# === LEVEL 5: Advanced Memory (future) ===
+# chromadb
+# langchain
+
+# === Development ===
+# pytest (for tests)

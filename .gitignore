@@ -1,0 +1,53 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+config/secrets.json
+*.key
+*.pem
+
+# Audio and temporary files
+*/temp/
+temp_test/
+*.wav
+*.mp3
+
+# Runtime data and logs
+data/*.json
+data/*.db
+data/memory/
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
